@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928DAB);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #f0f0f0;
+}
+
+.todo-container {
+  background: #2a2a3d;
+  padding: 30px;
+  border-radius: 20px;
+  width: 380px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  transition: 0.3s;
+}
+
+.todo-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+}
+
+.todo-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ffcc70;
+  letter-spacing: 1px;
+}
+
+.input-section {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #444;
+  border-radius: 12px 0 0 12px;
+  outline: none;
+  background: #1e1e2f;
+  color: #f0f0f0;
+  transition: 0.3s;
+}
+
+.input-section input:focus {
+  border-color: #ffcc70;
+  box-shadow: 0 0 8px #ffcc70;
+}
+
+.input-section button {
+  padding: 12px 20px;
+  border: none;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0 12px 12px 0;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.input-section button:hover {
+  background: linear-gradient(135deg, #ff5e62, #ff9966);
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Custom scrollbar */
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+ul::-webkit-scrollbar-thumb {
+  background: #ffcc70;
+  border-radius: 6px;
+}
+
+ul li {
+  padding: 12px;
+  background: #3a3a4d;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: #4a4a60;
+}
+
+ul li.completed {
+  text-decoration: line-through;
+  background: #2e3b2f;
+  color: #8aff8a;
+}
+
+ul li button {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+ul li button:hover {
+  background: #ff4444;
+  transform: scale(1.1);
+}
